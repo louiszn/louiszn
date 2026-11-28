@@ -1,5 +1,1 @@
-Hii! I'm Louis, a student and an independent developer.
-
-I spend most of my time writing software in TypeScript and digging into Linux. I usually end up somewhere between application code, APIs, operating systems and hardware.
-
-I'm currently migrating to [Codeberg](https://codeberg.org/louiszn). Most of my repositories here are now read-only mirrors or forks of other projects. I'm still active here, though, so feel free to tag me :D.
+**NOTE:** I'm not really active and able to work on new projects anymore because of some personal issues. I'm thinking about handing over some of my projects to my friends. You might still be able to see me around here for stuffs I believe they are useful tho. Thanks everyone for supporting me<3
